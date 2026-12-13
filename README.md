@@ -20,10 +20,6 @@ doesn't recognise. **Nothing to install** – just a small `.exe` you double-cli
 Dirt Town smooths edges with FXAA, a post-process blur that also softens fine detail and text.
 The game has no option to turn it off. This tool adds one.
 
-| | |
-|---|---|
-| **Before** | *(screenshot – FXAA on)* |
-| **After** | *(screenshot – FXAA off)* |
 
 ## Quick start
 
